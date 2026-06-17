@@ -1,0 +1,22 @@
+# Dependências e build
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+
+# Ambiente e segredos — nunca commitar
+.env
+.env.*
+!.env.example
+
+# Notas pessoais do Claude Code (não compartilhadas)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Sistema / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
